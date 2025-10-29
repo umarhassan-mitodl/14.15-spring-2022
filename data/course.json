@@ -1,0 +1,51 @@
+{
+  "term": "Spring",
+  "year": "2022",
+  "level": [
+    "Undergraduate",
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Computer Science",
+      "Computer Networks"
+    ],
+    [
+      "Social Science",
+      "Economics"
+    ]
+  ],
+  "legacy_uid": "",
+  "instructors": {
+    "content": [
+      "e7cf2ffc-9988-c91c-7038-056328ee9fed"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "4fa167be-0d4e-410c-a7f9-4beb5a851d45",
+    "website": "networks"
+  },
+  "course_title": "Networks",
+  "course_description": "Networks are ubiquitous in our modern society. The World Wide Web that links us to the rest of the world is the most visible example. But it is only one of many networks in which we are situated. Our social life is organized around networks of friends and colleagues. These networks determine our information, influence our opinions, and shape our political attitudes. They also link us, often through weak but important ties, to everybody else in the United States and in the world.\u00a0\n\nThis course will introduce the tools for the study of networks. It will show how certain common principles permeate the functioning of these diverse networks and how the same issues related to robustness, fragility, and interlinkages arise in many different types of networks.",
+  "department_numbers": [
+    "14",
+    "6"
+  ],
+  "extra_course_numbers": "6.207, 14.150",
+  "primary_course_number": "14.15",
+  "course_image_thumbnail": {
+    "content": "8f161e5f-766b-4061-9e9e-e5d197814059",
+    "website": "networks"
+  },
+  "learning_resource_types": [
+    "Lecture Notes",
+    "Open Textbooks",
+    "Problem Sets",
+    "Exams"
+  ],
+  "site_uid": "6dae7864-54d0-46e7-8c3c-f49ffa0ab264",
+  "site_short_id": "14.15-spring-2022",
+  "site_url_path": "courses/14-15-networks-spring-2022"
+}
